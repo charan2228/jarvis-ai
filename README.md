@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=250&section=header&text=J.A.R.V.I.S&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI-Powered%20Desktop%20Assistant&descAlignY=60"/>
+</p>
 # 🤖 J.A.R.V.I.S — MARK XXXIX
 
 <p align="center">

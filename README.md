@@ -75,11 +75,11 @@ A futuristic AI-powered desktop assistant inspired by Iron Man's J.A.R.V.I.S, fe
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=charan2228&show_icons=true&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=charan2228&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=charan2228&theme=tokyonight"/>
+  <img height="180em" src="https://streak-stats.demolab.com?user=charan2228&theme=tokyonight"/>
 </p>
 ---
 

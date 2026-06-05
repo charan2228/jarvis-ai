@@ -1,7 +1,7 @@
 # 🤖 J.A.R.V.I.S — MARK XXXIX
 
 <p align="center">
-  <img src="screenshots/jarvis-dashboard.png" alt="JARVIS Dashboard" width="100%">
+  <img src="screenshot/jarvis-dashboard.png" alt="JARVIS Dashboard" width="100%">
 </p>
 
 <p align="center">

@@ -72,32 +72,28 @@ A futuristic AI-powered desktop assistant inspired by Iron Man's J.A.R.V.I.S, fe
 * Interactive command console
 * Dynamic visual effects
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=charan2228&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
-</p>
 
-<p align="center">
-  <img height="180em" src="https://streak-stats.demolab.com?user=charan2228&theme=tokyonight"/>
-</p>
 ---
-
 ## 🏗️ System Architecture
 
+```text
 User Voice
-     ↓
+    ↓
 Speech Recognition
-     ↓
+    ↓
 Gemini AI
-     ↓
+    ↓
 Tool Execution Layer
-     ↓
-File Processing / Web Search / System Control
-     ↓
+    ↓
+System Automation
+    ↓
+File Processing
+    ↓
 Response Generation
-     ↓
+    ↓
 Voice Output + HUD Display
+```
 
 # 📸 Interface Preview
 
